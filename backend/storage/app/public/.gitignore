@@ -1,0 +1,14 @@
+*
+
+!.gitignore
+!business_logo/
+!gst_proof/
+!account_proof/
+
+business_logo/*
+gst_proof/*
+account_proof/*
+
+!business_logo/.gitignore
+!gst_proof/.gitignore
+!account_proof/.gitignore
